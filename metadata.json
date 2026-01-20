@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Hexo A.I (Mental Health Doctor) – By Mas.R",
+  "description": "An advanced, empathetic AI psychiatrist providing professional mental health counseling with switchable personas and real-time voice interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
